@@ -1,1 +1,1 @@
-Welcome to the cv-markov wiki!
+https://github.com/DmitryMarkov/cv-markov/wiki/Inspire-links
