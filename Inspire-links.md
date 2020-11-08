@@ -16,7 +16,6 @@
 
 - https://www.npmjs.com/package/jest-image-snapshot
 - https://meowni.ca/posts/2017-puppeteer-tests/
-
 - https://github.com/remarkjs/remark-lint/
 - https://github.com/postcss/postcss-cli
 - https://github.com/postcss/postcss#usage
